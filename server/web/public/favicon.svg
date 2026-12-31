@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#b4432c"/>
+  <rect x="7" y="7" width="50" height="50" rx="9" fill="none" stroke="#fbf6ec" stroke-opacity=".55" stroke-width="2"/>
+  <text x="32" y="45" font-family="'Songti SC','STSong','Noto Serif CJK SC','SimSun',serif" font-size="38" font-weight="700" text-anchor="middle" fill="#fdf8ee">记</text>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+.vite/
+coverage/
+*.tsbuildinfo
+.DS_Store
+# dist/ is intentionally NOT ignored: the built assets are committed and embedded by the Go server.
