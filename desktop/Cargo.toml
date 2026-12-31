@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/inote-core",
+    "crates/inote-cli",
+    "crates/inote-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+
+[workspace.dependencies]
+chrono = { version = "0.4.46", default-features = false, features = ["clock", "std", "serde"] }
+eframe = { version = "0.33.3", default-features = false, features = ["accesskit", "wgpu", "wayland", "x11", "default_fonts"] }
+egui = "0.33.3"
+egui-wgpu = "0.33.3"
+egui_kittest = "0.33.3"
+fontdb = "0.24.0"
+pulldown-cmark = "0.13.6"
+clap = { version = "4.6", features = ["derive", "env"] }
+directories = "6.0"
+env_logger = "0.11"
+keyring = "3.6"
+log = "0.4"
+reqwest = { version = "0.12.28", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tempfile = "3.27"
+thiserror = "2.0"
+tiny_http = "0.12"
+url = "2.5"
+uuid = { version = "1.30", features = ["v4", "v7", "serde"] }
+
+[profile.dev]
+debug = 1
+
+[profile.test]
+debug = 1

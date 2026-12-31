@@ -1,0 +1,30 @@
+[package]
+name = "inote-app"
+description = "Native macOS desktop app for inote (egui/eframe + wgpu)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "inote-app"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+eframe.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+fontdb.workspace = true
+inote-core = { path = "../inote-core" }
+log.workspace = true
+env_logger.workspace = true
+pulldown-cmark.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+egui_kittest.workspace = true
+tempfile.workspace = true

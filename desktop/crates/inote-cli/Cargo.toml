@@ -1,0 +1,25 @@
+[package]
+name = "inote-cli"
+description = "Headless sync / diagnostics / E2E CLI for the inote desktop core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "inote-cli"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+env_logger.workspace = true
+inote-core = { path = "../inote-core" }
+log.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
