@@ -1,0 +1,7 @@
+.DS_Store
+/server/inote-server
+/server/data/
+/data/
+/dist/
+/server/web/node_modules/
+/desktop/target/
